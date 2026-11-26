@@ -19,7 +19,7 @@ The projects we have developed for supporting WSMs & Unified Law:
 
 ### Q&As
 
-Check [this list](https://world-snapshot.github.io/doc/index.html?page=S6_materials/04_questions.md) and [org page](https://world-snapshot.github.io). If the questions does not exist, please submit an issue. :)
+Check [this list](https://world-snapshot.github.io/WSMs/?page=qa.md) and [org page](https://world-snapshot.github.io). If the questions does not exist, please submit an issue. :)
 
 
 <!--
